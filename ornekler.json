@@ -1,0 +1,7 @@
+{
+  "Trabzon": [["Ne yapıyorsun?", "Ne yapaysun?"], ["Geliyorum", "Celeyrum"]],
+  "Konya": [["Ne yapıyorsun?", "Napıyon?"], ["Geliyorum", "Geliyom"]],
+  "Gaziantep": [["Ne yapıyorsun?", "Neydiyon?"], ["Geliyorum", "Geliyem"]],
+  "Erzurum": [["Ne yapıyorsun?", "Neydisen?"], ["Geliyorum", "Geliyem"]],
+  "İzmir": [["Ne yapıyorsun?", "Napıyon?"], ["Geliyorum", "Geliyom"]]
+}

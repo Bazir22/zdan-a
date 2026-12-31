@@ -1,3 +1,4 @@
+import tablo from "../harfler.json" with { type: "json" };
 import yoreler from "../ornekler.json" with { type: "json" };
 
 export default async function handler(req, res) {
@@ -6,6 +7,15 @@ export default async function handler(req, res) {
   const { metin, yore } = req.body || {};
   if (typeof metin !== "string" || !metin.trim() || metin.length > 300 || !Object.hasOwn(yoreler, yore))
     return res.status(400).json({ hata: "Geçersiz istek." });
+
+  if (yore === "Trabzon") {
+    const ceviri = metin.toLocaleLowerCase("tr").replace(/\p{L}+/gu, kelime =>
+      [...kelime].map((h, i) =>
+        (i === kelime.length - 1 ? tablo.kelimeSonu[h] : tablo.kelimeIci[h])
+        ?? tablo.harfler[h] ?? h
+      ).join(""));
+    return res.status(200).json({ ceviri });
+  }
 
   const { notlar, ornekler } = yoreler[yore];
   const talimat = `Sen ${yore} ağzını iyi bilen, orada büyümüş birisin. Verilen İstanbul Türkçesi metni günlük hayatta söyleyeceğin gibi yaz.

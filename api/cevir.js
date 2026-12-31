@@ -1,4 +1,4 @@
-const ornekler = require("../ornekler.json");
+import ornekler from "../ornekler.json" with { type: "json" };
 
 module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).json({ hata: "Sadece POST" });

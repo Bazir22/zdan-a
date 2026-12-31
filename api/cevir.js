@@ -1,6 +1,6 @@
 import ornekler from "../ornekler.json" with { type: "json" };
 
-module.exports = async (req, res) => {
+export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ hata: "Sadece POST" });
   const { metin, yore } = req.body || {};
   if (typeof metin !== "string" || !metin.trim() || metin.length > 300 || !Object.hasOwn(ornekler, yore))

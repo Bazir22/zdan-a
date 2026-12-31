@@ -1,12 +1,1252 @@
 {
-"Trabzon":{"notlar":"Karadeniz ağzı: k sesi çoğu yerde ç/c'ye kayar, 'da', 'ula', 'uşak' kullanılır","ornekler":[["Ne yapıyorsun?","Ne yapaysun?"],["Geliyorum","Celeyrum"]]},
-"Konya":{"notlar":"-yor eki -yo olur, 'gari', 'heç' gibi söyleyişler","ornekler":[["Ne yapıyorsun?","Napıyon?"],["Geliyorum","Geliyom"]]},
-"Gaziantep":{"notlar":"'gurban', 'he', -yem ekleri","ornekler":[["Ne yapıyorsun?","Neydiyon?"],["Geliyorum","Geliyem"]]},
-"Erzurum":{"notlar":"'dadaş', 'gurban', k sesi g'ye yaklaşır","ornekler":[["Ne yapıyorsun?","Neydisen?"],["Geliyorum","Geliyem"]]},
-"İzmir":{"notlar":"Rahat Ege konuşması, 'gari', cümle sonunda 'be'","ornekler":[["Ne yapıyorsun?","Napıyon?"],["Geliyorum","Geliyom"]]},
-"Adana":{"notlar":"'gardaş', 'la', geniz n'si","ornekler":[["Ne yapıyorsun?","Napıyon la?"]]},
-"Kayseri":{"notlar":"İç Anadolu ağzı, -yon ekleri","ornekler":[["Ne yapıyorsun?","Napıyon?"]]},
-"Kastamonu":{"notlar":"Batı Karadeniz ağzı, -ya/-yo kısaltmaları","ornekler":[["Ne yapıyorsun?","Napıyon?"]]},
-"Diyarbakır":{"notlar":"'keke', 'lo', 'he valla'","ornekler":[["Ne yapıyorsun?","Ne edisen?"]]},
-"Edirne":{"notlar":"Trakya ağzı: baştaki h düşer, 'be ya', 'kızan'","ornekler":[["Hasan geliyor","Asan geliyo be ya"]]}
+  "Trabzon": {
+    "notlar": "Karadeniz ağzı: k sesi çoğu yerde ç'ye kayar",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasulsun?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber da?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Ne yapaysun?"
+      ],
+      [
+        "Geliyorum",
+        "Celeyrum"
+      ],
+      [
+        "Gidiyorum",
+        "Cideyrum"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nereye cideysun?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden celeysun?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün ne ettun?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarin bize celecek misun?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmeyrum"
+      ],
+      [
+        "Sormadım",
+        "Sormadum"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Haçen yemek yiyelum"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Karnum çok aciktu"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu uşak çimun?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakayim"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne deysun?"
+      ],
+      [
+        "Öyle mi?",
+        "Oyle mi?"
+      ],
+      [
+        "Tabii ki",
+        "Elbet da"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şimdi ne olacak?"
+      ],
+      [
+        "Biraz bekle",
+        "Biraz pekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Hemen celeyrum"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava çok soğuk da"
+      ],
+      [
+        "Kar yağıyor",
+        "Kar yağayi"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek cuzel olmiş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırayi"
+      ],
+      [
+        "Ben görmedim",
+        "Ben cörmedum"
+      ],
+      [
+        "Buraya gel",
+        "Buraya cel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamayrum"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendine eyi bak"
+      ]
+    ]
+  },
+  "Konya": {
+    "notlar": "-yor eki -yo olur, 'gari', 'heç'",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsıñ?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber gari?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napıyon?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyom"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyom"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidiyon?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyon?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün nettiñ?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelcen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmiyom"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yimek yiyek"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım pek acıktı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuk kimiñ?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakem"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyon?"
+      ],
+      [
+        "Öyle mi?",
+        "Öyle mi ki?"
+      ],
+      [
+        "Tabii ki",
+        "Heye ya"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şimdi nolcek?"
+      ],
+      [
+        "Biraz bekle",
+        "Azıcık bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Heman geliyom"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava pek soğuk"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağıyo"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek gözel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırıyo"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyom"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendiñe eyi bak"
+      ]
+    ]
+  },
+  "Gaziantep": {
+    "notlar": "-yorum eki -yem, -yorsun eki -yon; 'he', 'gurban'",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsıñ?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber gurban?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Neydiyon?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyem"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyem"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidiyon?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyon?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün neyittiñ?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelecen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmiyem"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemek yiyek"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım çoh acıhdı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuh kimiñ?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bahıyım"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyoñ?"
+      ],
+      [
+        "Öyle mi?",
+        "Öyle mi?"
+      ],
+      [
+        "Tabii ki",
+        "Heye tabi"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şindi nolacah?"
+      ],
+      [
+        "Biraz bekle",
+        "Azıcıh bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Heman geliyem"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava çoh soğuh"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağıyı"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Çoh gözel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırıyı"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyam"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendiñe eyi bah"
+      ]
+    ]
+  },
+  "Erzurum": {
+    "notlar": "-yorum eki -irem olur; k sesi g'ye yaklaşır",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Merhaba dadaş"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsen?"
+      ],
+      [
+        "Ne haber?",
+        "Ne var ne yoh?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Neydisen?"
+      ],
+      [
+        "Geliyorum",
+        "Gelirem"
+      ],
+      [
+        "Gidiyorum",
+        "Gidirem"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Hara gidirsen?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Haradan gelirsen?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün neyittin?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelecen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmirem"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemek yiyah"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım çoh acıhdı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu uşah kimin?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bahım"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyirsen?"
+      ],
+      [
+        "Öyle mi?",
+        "Ele mi?"
+      ],
+      [
+        "Tabii ki",
+        "Helbet"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "İndi noolacah?"
+      ],
+      [
+        "Biraz bekle",
+        "Bir az bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Heman gelirem"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava çoh soyuh"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağir"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Çoh gözel olmiş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağirir"
+      ],
+      [
+        "Ben görmedim",
+        "Men görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Edemirem"
+      ],
+      [
+        "Kendine iyi bak",
+        "Özüne eyi bah"
+      ]
+    ]
+  },
+  "İzmir": {
+    "notlar": "Rahat Ege konuşması, 'gari', 'be'",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Merhaba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsın be?"
+      ],
+      [
+        "Ne haber?",
+        "N'aber?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napıyon?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyom"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyom"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidiyon?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyon?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün naptın?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelcen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmiyom be"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemek yiyelim gari"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Karnım acıktı be"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuk kimin?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakem"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyon?"
+      ],
+      [
+        "Öyle mi?",
+        "Öyle mi ya?"
+      ],
+      [
+        "Tabii ki",
+        "He ya"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şimdi nolcek?"
+      ],
+      [
+        "Biraz bekle",
+        "Azcık bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Hemen geliyom"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava buz be"
+      ],
+      [
+        "Kar yağıyor",
+        "Kar yağıyo"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek güzel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Annem seni çağırıyo"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Buraya gel gari"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyom"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendine iyi bak"
+      ]
+    ]
+  },
+  "Adana": {
+    "notlar": "'gardaş', 'la', -yon ekleri",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsıñ gardaş?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber la?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napıyon la?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyom"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyom"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidiyon?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyon?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün naaptıñ?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelcen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmiyom"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemek yiyek"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım çoh acıhdı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuk kimiñ?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakem"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyoñ la?"
+      ],
+      [
+        "Öyle mi?",
+        "Öle mi?"
+      ],
+      [
+        "Tabii ki",
+        "He ya"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şindi nolacak?"
+      ],
+      [
+        "Biraz bekle",
+        "Azıcık bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Hemen geliyom"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava çok soğuk la"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağıyo"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Çok gözel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırıyo"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyom"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendiñe iyi bak"
+      ]
+    ]
+  },
+  "Kayseri": {
+    "notlar": "-yorum eki -yom, -yorsun eki -yon",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsıñ?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napıyon?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyom"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyom"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidiyon?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyon?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün nettiñ?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelcen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Heç bilmiyom"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yimek yiyek"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım acıhdı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuk kimiñ?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakim"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyon?"
+      ],
+      [
+        "Öyle mi?",
+        "Öle mi?"
+      ],
+      [
+        "Tabii ki",
+        "Heye"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şindi nolacak?"
+      ],
+      [
+        "Biraz bekle",
+        "Azcık bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Heman geliyom"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava pek soğuk"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağıyo"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek gözel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırıyo"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyom"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendiñe eyi bak"
+      ]
+    ]
+  },
+  "Kastamonu": {
+    "notlar": "Batı Karadeniz ağzı: -yor kısalır",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasıñ?"
+      ],
+      [
+        "Ne haber?",
+        "Ne haber gari?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napıyoñ?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyin"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyin"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nereye gidiyoñ?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliyoñ?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün nettiñ?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelceñ mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmeyin"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemek yiyelim"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Garnım pek acıktı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuk kimiñ?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakayın"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyoñ?"
+      ],
+      [
+        "Öyle mi?",
+        "Öyle mi?"
+      ],
+      [
+        "Tabii ki",
+        "Heye"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şindi nolcek?"
+      ],
+      [
+        "Biraz bekle",
+        "Azıcık bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Hemen geliyin"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava pek soğuk"
+      ],
+      [
+        "Kar yağıyor",
+        "Gar yağıyo"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek gözel olmuş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağırıyo"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Buraya gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamayın"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendiñe iyi bak"
+      ]
+    ]
+  },
+  "Diyarbakır": {
+    "notlar": "'keke', 'lo', 'he valla'",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Merheba"
+      ],
+      [
+        "Nasılsın?",
+        "Nasılsan keke?"
+      ],
+      [
+        "Ne haber?",
+        "Ne var ne yoh?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Ne edisen?"
+      ],
+      [
+        "Geliyorum",
+        "Gelirem"
+      ],
+      [
+        "Gidiyorum",
+        "Gidirem"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nere gidisen?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden gelisen?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün ne ettin?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelecisen?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmirem"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Hadi yemah yiyah"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Karnım çoh acıhtı"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu çocuh kimindır?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bahim"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diyisen?"
+      ],
+      [
+        "Öyle mi?",
+        "Öle mi?"
+      ],
+      [
+        "Tabii ki",
+        "He valla"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şimdi ne olacah?"
+      ],
+      [
+        "Biraz bekle",
+        "Biraz bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Hemen gelirem"
+      ],
+      [
+        "Hava çok soğuk",
+        "Hava çoh soğihtır"
+      ],
+      [
+        "Kar yağıyor",
+        "Kar yağiy"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Çoh güzel olmiş"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Anam seni çağiriy"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmemişem"
+      ],
+      [
+        "Buraya gel",
+        "Bura gel"
+      ],
+      [
+        "Yapamıyorum",
+        "Edemirem"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendıve eyi bah"
+      ]
+    ]
+  },
+  "Edirne": {
+    "notlar": "Trakya ağzı: baştaki h düşer, 'be ya', 'kızan'",
+    "ornekler": [
+      [
+        "Merhaba",
+        "Meraba be ya"
+      ],
+      [
+        "Nasılsın?",
+        "Nasısın?"
+      ],
+      [
+        "Ne haber?",
+        "N'aber be?"
+      ],
+      [
+        "Ne yapıyorsun?",
+        "Napaysın?"
+      ],
+      [
+        "Geliyorum",
+        "Geliyrım"
+      ],
+      [
+        "Gidiyorum",
+        "Gidiyrım"
+      ],
+      [
+        "Nereye gidiyorsun?",
+        "Nereye gidiysin?"
+      ],
+      [
+        "Nereden geliyorsun?",
+        "Nerden geliysin?"
+      ],
+      [
+        "Dün ne yaptın?",
+        "Dün naptın?"
+      ],
+      [
+        "Yarın bize gelecek misin?",
+        "Yarın bize gelcen mi?"
+      ],
+      [
+        "Bilmiyorum",
+        "Bilmiyrım"
+      ],
+      [
+        "Sormadım",
+        "Sormadım"
+      ],
+      [
+        "Hadi yemek yiyelim",
+        "Adi yemek yiyelim"
+      ],
+      [
+        "Karnım çok acıktı",
+        "Karnım pek acıktı be"
+      ],
+      [
+        "Bu çocuk kimin?",
+        "Bu kızan kimin?"
+      ],
+      [
+        "Bir bakayım",
+        "Bi bakayım"
+      ],
+      [
+        "Ne diyorsun?",
+        "Ne diysin?"
+      ],
+      [
+        "Öyle mi?",
+        "Öyle mi be?"
+      ],
+      [
+        "Tabii ki",
+        "Elbet be ya"
+      ],
+      [
+        "Şimdi ne olacak?",
+        "Şimdi nolcek?"
+      ],
+      [
+        "Biraz bekle",
+        "Biraz bekle"
+      ],
+      [
+        "Hemen geliyorum",
+        "Emen geliyrım"
+      ],
+      [
+        "Hava çok soğuk",
+        "Ava pek souk"
+      ],
+      [
+        "Kar yağıyor",
+        "Kar yaayi"
+      ],
+      [
+        "Çok güzel olmuş",
+        "Pek güzel olmuş be"
+      ],
+      [
+        "Annem seni çağırıyor",
+        "Annem seni çaarıyi"
+      ],
+      [
+        "Ben görmedim",
+        "Ben görmedim"
+      ],
+      [
+        "Buraya gel",
+        "Buraya gel be"
+      ],
+      [
+        "Yapamıyorum",
+        "Yapamıyrım"
+      ],
+      [
+        "Kendine iyi bak",
+        "Kendine iyi bak"
+      ]
+    ]
+  }
 }

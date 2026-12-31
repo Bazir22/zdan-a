@@ -1,7 +1,12 @@
 {
-  "Trabzon": [["Ne yapıyorsun?", "Ne yapaysun?"], ["Geliyorum", "Celeyrum"]],
-  "Konya": [["Ne yapıyorsun?", "Napıyon?"], ["Geliyorum", "Geliyom"]],
-  "Gaziantep": [["Ne yapıyorsun?", "Neydiyon?"], ["Geliyorum", "Geliyem"]],
-  "Erzurum": [["Ne yapıyorsun?", "Neydisen?"], ["Geliyorum", "Geliyem"]],
-  "İzmir": [["Ne yapıyorsun?", "Napıyon?"], ["Geliyorum", "Geliyom"]]
+"Trabzon":{"notlar":"Karadeniz ağzı: k sesi çoğu yerde ç/c'ye kayar, 'da', 'ula', 'uşak' kullanılır","ornekler":[["Ne yapıyorsun?","Ne yapaysun?"],["Geliyorum","Celeyrum"]]},
+"Konya":{"notlar":"-yor eki -yo olur, 'gari', 'heç' gibi söyleyişler","ornekler":[["Ne yapıyorsun?","Napıyon?"],["Geliyorum","Geliyom"]]},
+"Gaziantep":{"notlar":"'gurban', 'he', -yem ekleri","ornekler":[["Ne yapıyorsun?","Neydiyon?"],["Geliyorum","Geliyem"]]},
+"Erzurum":{"notlar":"'dadaş', 'gurban', k sesi g'ye yaklaşır","ornekler":[["Ne yapıyorsun?","Neydisen?"],["Geliyorum","Geliyem"]]},
+"İzmir":{"notlar":"Rahat Ege konuşması, 'gari', cümle sonunda 'be'","ornekler":[["Ne yapıyorsun?","Napıyon?"],["Geliyorum","Geliyom"]]},
+"Adana":{"notlar":"'gardaş', 'la', geniz n'si","ornekler":[["Ne yapıyorsun?","Napıyon la?"]]},
+"Kayseri":{"notlar":"İç Anadolu ağzı, -yon ekleri","ornekler":[["Ne yapıyorsun?","Napıyon?"]]},
+"Kastamonu":{"notlar":"Batı Karadeniz ağzı, -ya/-yo kısaltmaları","ornekler":[["Ne yapıyorsun?","Napıyon?"]]},
+"Diyarbakır":{"notlar":"'keke', 'lo', 'he valla'","ornekler":[["Ne yapıyorsun?","Ne edisen?"]]},
+"Edirne":{"notlar":"Trakya ağzı: baştaki h düşer, 'be ya', 'kızan'","ornekler":[["Hasan geliyor","Asan geliyo be ya"]]}
 }

@@ -4,52 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ağız Çevirici</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#eef3f1;--kutu:#fff;--yazi:#14302b;--vurgu:#a3123a}
-@media(prefers-color-scheme:dark){:root{--bg:#10201d;--kutu:#182e29;--yazi:#e6f0ed;--vurgu:#e0517a}}
-body{margin:0;background:var(--bg);color:var(--yazi);font:17px/1.5 system-ui,sans-serif}
-main{max-width:900px;margin:auto;padding:24px 16px}
-h1{font:700 2.2rem Georgia,serif;margin:0 0 16px}
-.ikili{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:12px 0}
-textarea,.cikti{box-sizing:border-box;width:100%;min-height:180px;padding:14px;border:2px solid var(--vurgu);border-radius:8px;background:var(--kutu);color:inherit;font:inherit;white-space:pre-wrap}
-select,button{font:inherit;padding:10px 16px;border-radius:8px;border:2px solid var(--vurgu);background:var(--kutu);color:inherit;cursor:pointer}
-#cevir{background:var(--vurgu);color:#fff}
+:root{color-scheme:light dark;--bg:#dfe8ff;--kart:#fff;--yazi:#17184a;--ana:#2b35d8;--sari:#ffd23f}
+@media(prefers-color-scheme:dark){:root{--bg:#11123a;--kart:#1d1f55;--yazi:#eef0ff;--ana:#4650f0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:500 18px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:32px 16px}
+h1{font-size:clamp(2.4rem,9vw,3.8rem);line-height:1;margin:0 0 24px}
+#yoreler{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+button{font:inherit;cursor:pointer;border:2px solid var(--ana);border-radius:99px;padding:8px 18px;background:transparent;color:inherit}
+button[aria-pressed=true],#cevir{background:var(--ana);color:#fff}
+textarea,.balon{width:100%;min-height:130px;border:0;border-radius:22px;padding:18px;background:var(--kart);color:inherit;font:inherit;white-space:pre-wrap}
+.balon{position:relative;margin:28px 0 12px;background:var(--sari);color:#17184a;font-size:1.4rem}
+.balon::before{content:"";position:absolute;top:-16px;left:32px;border:9px solid transparent;border-bottom-color:var(--sari)}
+.sira{display:flex;gap:8px;margin-top:12px}
 </style>
 </head>
 <body>
 <main>
-<h1>Ağız Çevirici</h1>
-<select id="yore" aria-label="Yöre">
-<option>Trabzon</option><option>Konya</option><option>Gaziantep</option><option>Erzurum</option><option>İzmir</option>
-</select>
-<div class="ikili">
-<textarea id="giris" maxlength="300" placeholder="İstanbul Türkçesiyle yaz (en fazla 300 karakter)"></textarea>
-<div class="cikti" id="cikti" aria-live="polite"></div>
-</div>
-<button id="cevir">Çevir</button>
-<button id="dinle">Dinle</button>
-<button id="kopyala">Kopyala</button>
+<h1>Memleketçe söyle</h1>
+<div id="yoreler"></div>
+<textarea id="giris" maxlength="300" aria-label="Metin" placeholder="İstanbul Türkçesiyle yaz"></textarea>
+<div class="sira"><button id="cevir">Çevir</button></div>
+<div class="balon" id="cikti" aria-live="polite"></div>
+<div class="sira"><button id="dinle">Dinle</button><button id="kopyala">Kopyala</button></div>
 </main>
 <script>
 const $ = id => document.getElementById(id);
-const hafiza = new Map();
-let sonuc = "";
-function yaz(metin, gercek) { $("cikti").textContent = metin; sonuc = gercek ? metin : ""; }
+let yore = "", sonuc = "";
+const yaz = (t, gercek) => { $("cikti").textContent = t; sonuc = gercek ? t : ""; };
+fetch("/api/cevir").then(r => r.json()).then(liste => {
+  liste.forEach(ad => {
+    const b = document.createElement("button");
+    b.textContent = ad;
+    b.onclick = () => {
+      yore = ad;
+      [...$("yoreler").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+      yaz("");
+    };
+    $("yoreler").append(b);
+  });
+  $("yoreler").firstChild.click();
+}).catch(() => yaz("Yöreler yüklenemedi, sayfayı yenile."));
 $("cevir").onclick = async () => {
-  const metin = $("giris").value.trim(), yore = $("yore").value;
-  if (!metin) return yaz("Önce bir cümle yaz.");
-  const anahtar = yore + "|" + metin;
-  if (hafiza.has(anahtar)) return yaz(hafiza.get(anahtar), true);
+  const metin = $("giris").value.trim();
+  if (!metin || !yore) return yaz("Önce bir cümle yaz.");
   $("cevir").disabled = true;
   yaz("Çevriliyor...");
   try {
     const r = await fetch("/api/cevir", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({metin, yore})});
     const v = await r.json();
     if (!r.ok) throw new Error(v.hata);
-    hafiza.set(anahtar, v.ceviri);
     yaz(v.ceviri, true);
   } catch (e) {
-    yaz(e.message || "Bağlantı hatası, tekrar dene.");
+    yaz("Çeviri alınamadı, biraz sonra tekrar dene.");
   }
   $("cevir").disabled = false;
 };

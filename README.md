@@ -1,14 +1,23 @@
-# Welcome to your Lovable project
+# Zdan A
+
+Google Çeviri benzeri, modern ve sade bir web uygulaması yap.
+Sol kutuda "İstanbul Türkçesi" metin girişi, sağ kutuda çevrilmiş çıktı alanı olsun.
+Üstte sağ kutu için il/ağız seçici dropdown olsun: "Kastamonu", "Siirt", "Karadeniz", "Ege".
+Şimdilik gerçek API bağlama; seçilen ile göre basit kural tabanlı mock çeviri yapsın (örneğin birkaç kelime değiştirip sonuna yöre notu eklesin).
+Sağ kutunun altında "Seslendir" butonu olsun ve tarayıcının Web Speech API (speechSynthesis, tr-TR) ile çıktıyı okusun.
+Ayrıca "Kopyala" ve "Temizle" butonları ekle. Mobil uyumlu olsun.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://zdan-a.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/226107b8-dbda-4341-98d1-531b28dd461b).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +29,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
